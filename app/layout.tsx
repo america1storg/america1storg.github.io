@@ -7,6 +7,7 @@ import { FeatureFlagProvider } from "@/components/FeatureFlagProvider";
 import { FlagDebugger } from "@/components/FlagDebugger";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { DEFAULT_OG_IMAGE, ogImages, sharedOpenGraph } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -48,26 +49,17 @@ export const metadata: Metadata = {
     telephone: false,
   },
   openGraph: {
-    type: "website",
-    locale: "en_US",
+    ...sharedOpenGraph,
     url: "https://america1stusa.vercel.app",
-    siteName: "America First",
     title: "America First - Civic Education & Advocacy",
     description: "Civic education and advocacy promoting logical reasoning and principled decision-making.",
-    images: [
-      {
-        url: "https://america1stusa.vercel.app/logo-full-transparent.png",
-        width: 1200,
-        height: 630,
-        alt: "America First - Civic Education & Advocacy",
-      },
-    ],
+    images: ogImages("America First - Civic Education & Advocacy"),
   },
   twitter: {
     card: "summary_large_image",
     title: "America First - Civic Education & Advocacy",
     description: "Civic education and advocacy promoting logical reasoning and principled decision-making.",
-    images: ["https://america1stusa.vercel.app/logo-full-transparent.png"],
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: {
     index: true,

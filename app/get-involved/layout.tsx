@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { DEFAULT_OG_IMAGE, ogImages, sharedOpenGraph } from '@/lib/seo';
 
 export const metadata: Metadata = {
   alternates: {
@@ -7,24 +8,17 @@ export const metadata: Metadata = {
   title: 'Get Involved',
   description: 'Volunteer opportunities and civic engagement programs. Join advisory boards, serve locally, and make a difference.',
   openGraph: {
+    ...sharedOpenGraph,
     title: 'Get Involved | America First',
     description: 'Volunteer opportunities and civic engagement programs to serve your community.',
     url: 'https://america1stusa.vercel.app/get-involved',
-    type: 'website',
-    images: [
-      {
-        url: 'https://america1stusa.vercel.app/logo-full-transparent.png',
-        width: 1200,
-        height: 630,
-        alt: 'Get Involved with America First',
-      },
-    ],
+    images: ogImages('Get Involved with America First'),
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Get Involved | America First',
     description: 'Volunteer opportunities and civic engagement programs.',
-    images: ['https://america1stusa.vercel.app/logo-full-transparent.png'],
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { ArticlesClient } from '@/components/ArticlesClient';
 import { sql } from '@vercel/postgres';
 import ArticlesLoading from './loading';
+import { DEFAULT_OG_IMAGE, ogImages, sharedOpenGraph } from '@/lib/seo';
 
 export const metadata: Metadata = {
   alternates: {
@@ -11,23 +12,17 @@ export const metadata: Metadata = {
   title: "Articles",
   description: "Read articles on civic education, American values, and principled decision-making. Stay informed on issues affecting our nation.",
   openGraph: {
+    ...sharedOpenGraph,
     title: "Articles | America First",
     description: "Read articles on civic education, American values, and principled decision-making.",
     url: "https://america1stusa.vercel.app/articles",
-    images: [
-      {
-        url: "https://america1stusa.vercel.app/logo-full-transparent.png",
-        width: 1200,
-        height: 630,
-        alt: "America First Articles",
-      },
-    ],
+    images: ogImages('America First Articles'),
   },
   twitter: {
     card: "summary_large_image",
     title: "Articles | America First",
     description: "Read articles on civic education, American values, and principled decision-making.",
-    images: ["https://america1stusa.vercel.app/logo-full-transparent.png"],
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
