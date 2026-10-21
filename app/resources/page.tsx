@@ -103,6 +103,14 @@ const fallbackResources: Resource[] = [
     category: 'Government',
     imageUrl: `${BLOB_BASE_URL}/america.jpg`,
   },
+  {
+    title: 'Report Fraud',
+    url: 'https://america.gov/fraud',
+    description: 'Report fraud, waste, and abuse in your community. Help protect taxpayer dollars by flagging suspected fraud directly to the federal government.',
+    domain: 'america.gov',
+    category: 'Government',
+    imageUrl: `${BLOB_BASE_URL}/america.jpg`,
+  },
 ];
 
 export default function ResourcesPage() {
