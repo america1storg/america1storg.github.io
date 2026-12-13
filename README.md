@@ -15,6 +15,7 @@ A modern civic education website with dynamic content management, database-drive
 | **[PROJECT_SETUP.md](./PROJECT_SETUP.md)** | Complete setup guide for new machines | 20 min |
 | **[STREAMLINED_CARD_UPLOAD.md](./docs/STREAMLINED_CARD_UPLOAD.md)** | Add resource cards without code | 2 min |
 | **[VOLUNTEER_IMAGE_PROMPTS.md](./docs/VOLUNTEER_IMAGE_PROMPTS.md)** | AI prompts for generating card images | N/A |
+| **[SEASONAL_CAMPAIGNS.md](./docs/SEASONAL_CAMPAIGNS.md)** | Temporary holiday pages (Christmas 2026 is live Dec 1-31): how to turn them off and how to add the next one | 10 min |
 | [DEPLOYMENT.md](./DEPLOYMENT.md) | Deploy to Vercel | 10 min |
 | [RESOURCES_ADMIN_GUIDE.md](./RESOURCES_ADMIN_GUIDE.md) | Admin panel usage | 5 min |
 | [ENGINEERING_README.md](./ENGINEERING_README.md) | Technical architecture | N/A |
@@ -284,6 +285,11 @@ EMAIL_FROM="America First <americafirstusateam@gmail.com>"
 2. Click "Edit" on any article
 3. Make changes in rich text editor
 4. Click "Publish"
+
+### Holiday Pages (Temporary)
+The Christmas 2026 giving page (`/holidays/christmas`), its home page banner and its nav tab switch off on their own after Dec 31, 2026.
+→ Undo it early or remove it: [docs/SEASONAL_CAMPAIGNS.md](./docs/SEASONAL_CAMPAIGNS.md#after-the-holiday-getting-the-site-back-to-how-it-was)
+→ Make one for another holiday (July 4, Easter, ...): [docs/SEASONAL_CAMPAIGNS.md](./docs/SEASONAL_CAMPAIGNS.md#doing-this-again-for-another-holiday)
 
 ### Migrate Hardcoded Cards
 → See [docs/STREAMLINED_CARD_UPLOAD.md](./docs/STREAMLINED_CARD_UPLOAD.md#converting-hardcoded-cards-to-database-driven)

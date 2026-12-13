@@ -10,6 +10,7 @@ import { NewsletterSubscribe } from '@/components/NewsletterSubscribe';
 import { OrganizationSchema, WebsiteSchema } from '@/components/StructuredData';
 import { FeatureGate } from '@/components/FeatureGate';
 import { HomeCarousel } from '@/components/HomeCarousel';
+import { SeasonalBanner } from '@/components/seasonal/SeasonalBanner';
 
 // Removed force-dynamic - homepage is now static with client-side theme only
 
@@ -355,6 +356,8 @@ export default function Home() {
 
         {/* Hero */}
         <section className="min-h-screen flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto relative pt-32">
+          {/* Seasonal campaign banner (shows only while a campaign is live) */}
+          <SeasonalBanner />
           <p
             className="text-xs tracking-[0.4em] uppercase font-medium mb-4"
             style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}

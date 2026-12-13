@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useTheme } from './ThemeProvider';
 import { ThemeToggleIcon } from './ThemeToggleIcon';
+import { SeasonalNavLink } from './seasonal/SeasonalNavLink';
 
 export function Navigation() {
   const pathname = usePathname();
@@ -43,6 +44,7 @@ export function Navigation() {
               </span>
             </Link>
             <div className="flex gap-6 items-center">
+              <SeasonalNavLink variant="desktop" pathname={pathname} isDark={isDark} />
               <Link
                 href="/articles"
                 className="transition-colors text-sm font-medium hover:opacity-80"
@@ -165,6 +167,12 @@ export function Navigation() {
           {/* Mobile Menu */}
           {mobileMenuOpen && (
             <div className="pb-4 pt-2 space-y-2">
+              <SeasonalNavLink
+                variant="mobile"
+                pathname={pathname}
+                isDark={isDark}
+                onNavigate={() => setMobileMenuOpen(false)}
+              />
               <Link
                 href="/search"
                 onClick={() => setMobileMenuOpen(false)}

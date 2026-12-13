@@ -142,6 +142,7 @@ SELECT * FROM users;           # View admins
 - **Complete Setup:** [PROJECT_SETUP.md](../PROJECT_SETUP.md)
 - **Card Upload Guide:** [STREAMLINED_CARD_UPLOAD.md](./STREAMLINED_CARD_UPLOAD.md)
 - **AI Prompts:** [VOLUNTEER_IMAGE_PROMPTS.md](./VOLUNTEER_IMAGE_PROMPTS.md)
+- **Holiday Pages (temporary):** [SEASONAL_CAMPAIGNS.md](./SEASONAL_CAMPAIGNS.md): [turn off or remove the Christmas page](./SEASONAL_CAMPAIGNS.md#after-the-holiday-getting-the-site-back-to-how-it-was), [add the next holiday](./SEASONAL_CAMPAIGNS.md#doing-this-again-for-another-holiday)
 - **Project Overview:** [README.md](../README.md)
 
 ---

@@ -111,6 +111,12 @@ This project has comprehensive documentation for different audiences and use cas
 ### "How do I troubleshoot X?"
 → [ENGINEERING_README.md § Troubleshooting](./ENGINEERING_README.md#-troubleshooting)
 
+### "How do I take down the Christmas page / get the site back to normal?"
+→ [docs/SEASONAL_CAMPAIGNS.md § After the holiday](./docs/SEASONAL_CAMPAIGNS.md#after-the-holiday-getting-the-site-back-to-how-it-was) (it also switches off on its own after Dec 31, 2026)
+
+### "How do I make a page for another holiday (July 4, Easter, ...)?"
+→ [docs/SEASONAL_CAMPAIGNS.md § Another holiday](./docs/SEASONAL_CAMPAIGNS.md#doing-this-again-for-another-holiday)
+
 ### "Something broke in production"
 → [DEPLOYMENT.md § Troubleshooting](./DEPLOYMENT.md#troubleshooting)
 
