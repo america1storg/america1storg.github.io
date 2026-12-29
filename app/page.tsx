@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 import { useTheme } from '@/components/ThemeProvider';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { SocialLinks } from '@/components/SocialLinks';
 import { NewsletterSubscribe } from '@/components/NewsletterSubscribe';
 import { OrganizationSchema, WebsiteSchema } from '@/components/StructuredData';
@@ -355,20 +356,22 @@ export default function Home() {
 
         {/* Hero */}
         <section className="min-h-screen flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto relative pt-32">
-          <p
+          <Reveal><p
             className="text-xs tracking-[0.4em] uppercase font-medium mb-4"
             style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}
           >
             Independent · Civic Education & Advocacy · In Formation
-          </p>
+          </p></Reveal>
           <h1
             className="text-6xl md:text-9xl font-extrabold leading-[1.0] tracking-tight mb-6"
             style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}
           >
-            <span style={{ color: isDark ? '#fff' : '#000' }}>America</span><br />
-            <span style={{ color: '#3b82f6' }}>First</span>
+            <AnimatedWords delay={0.1} stagger={0.15}>
+              <span style={{ color: isDark ? '#fff' : '#000' }}>America</span><br />
+              <span style={{ color: '#3b82f6' }}>First</span>
+            </AnimatedWords>
           </h1>
-          <p
+          <Reveal delay={0.35}><p
             className="text-lg md:text-2xl max-w-[650px] mt-4 leading-relaxed"
             style={{
               color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)',
@@ -378,8 +381,8 @@ export default function Home() {
             An <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">independent</strong> civic education and advocacy organization committed to
             restoring <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">logical reasoning</strong>, <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">fairness</strong>,
             and <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">principled decision-making</strong> from an America-First perspective.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-8">
+          </p></Reveal>
+          <Reveal delay={0.55} className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-8">
             <Link
               href="/articles"
               className="px-6 py-3 sm:px-7 sm:py-3.5 bg-blue-600 text-white rounded-lg font-semibold text-base sm:text-lg hover:bg-blue-700 transition-all hover:scale-105 shadow-lg text-center"
@@ -397,10 +400,10 @@ export default function Home() {
             >
               Learn More
             </Link>
-          </div>
+          </Reveal>
 
           {/* Social Media Links */}
-          <div className="mt-8 mb-20">
+          <Reveal delay={0.7} className="mt-8 mb-20">
             <p
               className="text-xs tracking-[0.3em] uppercase font-medium mb-4"
               style={{ color: isDark ? 'rgba(255, 255, 255, 0.4)' : 'rgba(0, 0, 0, 0.4)' }}
@@ -408,7 +411,7 @@ export default function Home() {
               Follow Us
             </p>
             <SocialLinks size="lg" />
-          </div>
+          </Reveal>
 
           <div className="scroll-hint">Scroll to explore</div>
         </section>
@@ -422,40 +425,43 @@ export default function Home() {
 
         {/* Mission */}
         <section className="min-h-[110vh] flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto">
-          <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Mission</p>
+          <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Mission</p></Reveal>
           <h2 className="text-5xl md:text-7xl font-extrabold leading-[1.0] tracking-tight" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)', color: isDark ? '#fff' : '#000' }}>
+            <AnimatedWords>
             Educate Americans on the<br />
             <span style={{ color: '#3b82f6' }}>principles</span> that make<br />
-            this country <span style={{ color: '#ef4444' }}>great</span>.
+            this country <span style={{ color: '#ef4444' }}>great</span>.</AnimatedWords>
           </h2>
-          <p className="text-lg md:text-2xl max-w-[650px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
+          <Reveal delay={0.35}><p className="text-lg md:text-2xl max-w-[650px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
             We uphold the <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">law</strong>, protect national interests, and
             promote <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">fact-based discourse</strong>. We support
             <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold"> truth</strong>, <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">data</strong>, and the
             <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold"> Constitution</strong> — not any party.
-          </p>
+          </p></Reveal>
         </section>
 
         {/* Stand */}
         <section className="min-h-[110vh] flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto">
-          <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Stance</p>
+          <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Stance</p></Reveal>
           <h2 className="text-5xl md:text-7xl font-extrabold leading-[1.0] tracking-tight" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)', color: isDark ? '#fff' : '#000' }}>
+            <AnimatedWords>
             America — its people,<br />
             its <span style={{ color: '#3b82f6' }}>future</span> —<br />
-            <span style={{ color: '#ef4444' }}>above all</span> foreign interests.
+            <span style={{ color: '#ef4444' }}>above all</span> foreign interests.</AnimatedWords>
           </h2>
-          <p className="text-lg md:text-2xl max-w-[650px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
+          <Reveal delay={0.35}><p className="text-lg md:text-2xl max-w-[650px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
             We support <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">global cooperation</strong>, but never at the cost
             of compromising America's strength or values. Every nation puts its
             own interests first — <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">America should be no different</strong>.
-          </p>
+          </p></Reveal>
         </section>
 
         {/* Principles */}
         <section className="min-h-[110vh] flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto">
-          <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Principles</p>
+          <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Our Principles</p></Reveal>
           <h2 className="text-5xl md:text-7xl font-extrabold leading-[1.0] tracking-tight mb-12" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}>
-            <span style={{ color: '#3b82f6' }}>Logic</span> · <span style={{ color: isDark ? '#fff' : '#000' }}>Fairness</span> · <span style={{ color: '#ef4444' }}>Loyalty</span>
+            <AnimatedWords>
+            <span style={{ color: '#3b82f6' }}>Logic</span> · <span style={{ color: isDark ? '#fff' : '#000' }}>Fairness</span> · <span style={{ color: '#ef4444' }}>Loyalty</span></AnimatedWords>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 max-w-[960px]">
             {[
@@ -463,9 +469,9 @@ export default function Home() {
               { icon: '🧠', title: 'Logical Reasoning', desc: 'Decisions rooted in data, analysis, and clear thinking.' },
               { icon: '🤝', title: 'Unity & Diversity', desc: 'We welcome all who embrace American values.' },
               { icon: '🇺🇸', title: 'America First', desc: 'Our nation\'s prosperity and security come first.' }
-            ].map((item) => (
+            ].map((item, index) => (
+              <Reveal key={item.title} delay={0.15 * index}>
               <div
-                key={item.title}
                 className="p-7 rounded-3xl transition-all hover:-translate-y-2"
                 style={{
                   background: isDark
@@ -482,29 +488,31 @@ export default function Home() {
                 <h3 className="text-xl font-semibold mb-2" style={{ color: isDark ? '#fff' : '#000' }}>{item.title}</h3>
                 <p className="text-sm leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.85)' : 'rgba(0, 0, 0, 0.75)' }}>{item.desc}</p>
               </div>
+              </Reveal>
             ))}
           </div>
         </section>
 
         {/* Closing */}
         <section className="min-h-[120vh] flex flex-col justify-center px-[6vw] max-w-[1400px] mx-auto pb-32">
-          <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Join the Mission</p>
+          <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}>Join the Mission</p></Reveal>
           <h2 className="text-5xl md:text-7xl font-extrabold leading-[1.0] tracking-tight" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)', color: isDark ? '#fff' : '#000' }}>
+            <AnimatedWords>
             Loyalty to <span style={{ color: '#3b82f6' }}>America</span><br />
-            must come <span style={{ color: '#ef4444' }}>first</span>.
+            must come <span style={{ color: '#ef4444' }}>first</span>.</AnimatedWords>
           </h2>
-          <p className="text-lg md:text-2xl max-w-[540px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
+          <Reveal delay={0.35}><p className="text-lg md:text-2xl max-w-[540px] mt-6 leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)', textShadow: isDark ? '0 0 40px rgba(0, 0, 0, 0.9)' : '0 0 40px rgba(255, 255, 255, 0.9)' }}>
             For those who serve, lead, or aspire to represent this nation —
             <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold"> loyalty must be to America first</strong>.
-          </p>
+          </p></Reveal>
           <p className="text-base mt-8" style={{ color: isDark ? 'rgba(255, 255, 255, 0.45)' : 'rgba(0, 0, 0, 0.45)' }}>
             Nonpartisan · Civic Education · In Formation
           </p>
 
           {/* Newsletter Subscription */}
-          <div className="mt-16 max-w-[500px]">
+          <Reveal delay={0.2} className="mt-16 max-w-[500px]">
             <NewsletterSubscribe variant="card" />
-          </div>
+          </Reveal>
         </section>
 
         {/* Footer */}

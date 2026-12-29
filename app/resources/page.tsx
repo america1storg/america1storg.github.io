@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { useTheme } from '@/components/ThemeProvider';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { ExternalLinkModal } from '@/components/ExternalLinkModal';
@@ -260,26 +261,28 @@ export default function ResourcesPage() {
 
       {/* Header */}
       <header className="pt-32 pb-16 px-[6vw] max-w-[1400px] mx-auto">
-        <p
+        <Reveal><p
           className="text-xs tracking-[0.4em] uppercase font-medium mb-4"
           style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}
         >
           Civic Resources
-        </p>
+        </p></Reveal>
         <h1
           className="text-6xl md:text-8xl font-extrabold leading-[1.0] tracking-tight mb-6"
           style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}
         >
+<AnimatedWords stagger={0.12}>
           <span style={{ color: isDark ? '#fff' : '#000' }}>Resources</span>
+</AnimatedWords>
         </h1>
-        <p
+        <Reveal delay={0.4}><p
           className="text-lg md:text-2xl max-w-[650px]"
           style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}
         >
           Trusted resources to help Americans stay <strong style={{ color: isDark ? '#fff' : '#000' }}>informed</strong>,{' '}
           <strong style={{ color: isDark ? '#fff' : '#000' }}>engaged</strong>, and{' '}
           <strong style={{ color: isDark ? '#fff' : '#000' }}>active</strong> in civic life.
-        </p>
+        </p></Reveal>
       </header>
 
       {/* Resources Grid */}

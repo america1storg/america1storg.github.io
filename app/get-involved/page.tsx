@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useTheme } from '@/components/ThemeProvider';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { ExternalLinkModal } from '@/components/ExternalLinkModal';
@@ -86,20 +87,22 @@ export default function GetInvolvedPage() {
 
       {/* Header */}
       <header className="pt-32 pb-16 px-[6vw] max-w-[1400px] mx-auto">
-        <p
+        <Reveal><p
           className="text-xs tracking-[0.4em] uppercase font-medium mb-4"
           style={{ color: isDark ? 'rgba(255, 255, 255, 0.5)' : 'rgba(0, 0, 0, 0.5)' }}
         >
           Make a Difference
-        </p>
+        </p></Reveal>
         <h1
           className="text-6xl md:text-8xl font-extrabold leading-[1.0] tracking-tight mb-6"
           style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}
         >
+<AnimatedWords stagger={0.12}>
           <span style={{ color: isDark ? '#fff' : '#000' }}>Get </span>
           <span style={{ color: '#3b82f6' }}>Involved</span>
+</AnimatedWords>
         </h1>
-        <p
+        <Reveal delay={0.4}><p
           className="text-lg md:text-2xl max-w-[750px] leading-relaxed"
           style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}
         >
@@ -110,7 +113,7 @@ export default function GetInvolvedPage() {
           <strong style={{ color: isDark ? '#fff' : '#000' }}>writers</strong>, and{' '}
           <strong style={{ color: isDark ? '#fff' : '#000' }}>local organizers</strong> to serve their communities
           and strengthen America.
-        </p>
+        </p></Reveal>
       </header>
 
       {/* Call-to-Action Cards */}
@@ -186,7 +189,7 @@ export default function GetInvolvedPage() {
           className="text-3xl md:text-5xl font-bold mb-8"
           style={{ color: isDark ? '#fff' : '#000' }}
         >
-          National Volunteer Platforms
+          <AnimatedWords>National Volunteer Platforms</AnimatedWords>
         </h2>
 
         {/* Loading Skeleton */}
@@ -336,7 +339,7 @@ export default function GetInvolvedPage() {
             className="text-3xl md:text-5xl font-bold mb-6"
             style={{ color: isDark ? '#fff' : '#000' }}
           >
-            Every American Can Make a Difference
+            <AnimatedWords>Every American Can Make a Difference</AnimatedWords>
           </h2>
           <p
             className="text-lg md:text-xl max-w-[700px] mx-auto mb-8"

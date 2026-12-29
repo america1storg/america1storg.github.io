@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useTheme } from './ThemeProvider';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { Navigation } from './Navigation';
 import { Footer } from './Footer';
 import { ShareButton } from './ShareButton';
@@ -34,15 +35,17 @@ export function ArticlesClient({ articles }: { articles: Article[] }) {
 
       {/* Header */}
       <header className="pt-32 pb-16 px-[6vw] max-w-[1400px] mx-auto">
-        <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Knowledge Center</p>
+        <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Knowledge Center</p></Reveal>
         <h1 className="text-6xl md:text-8xl font-extrabold leading-[1.0] tracking-tight mb-6" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)', color: isDark ? '#fff' : '#000' }}>
+<AnimatedWords stagger={0.12}>
           <span>Articles</span>
+</AnimatedWords>
         </h1>
-        <p className="text-lg md:text-2xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
+        <Reveal delay={0.4}><p className="text-lg md:text-2xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
           Insights on <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">civic education</strong>,{' '}
           <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">constitutional principles</strong>, and{' '}
           <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">American values</strong>.
-        </p>
+        </p></Reveal>
       </header>
 
       {/* Disclaimer */}

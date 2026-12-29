@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useTheme } from '@/components/ThemeProvider';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { ContactForm } from '@/components/ContactForm';
@@ -28,14 +29,16 @@ export default function About() {
 
         {/* Header */}
         <header className="pt-32 pb-16 px-[6vw] max-w-[1400px] mx-auto">
-          <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Who We Are</p>
+          <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Who We Are</p></Reveal>
           <h1 className="text-6xl md:text-8xl font-extrabold leading-[1.0] tracking-tight mb-6" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}>
+<AnimatedWords stagger={0.12}>
             <span style={{ color: isDark ? '#fff' : '#000' }}>About</span><br />
             <span style={{ color: '#3b82f6' }}>America First</span>
+</AnimatedWords>
           </h1>
-          <p className="text-lg md:text-2xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
+          <Reveal delay={0.4}><p className="text-lg md:text-2xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
             Nonpartisan civic education for <strong style={{ color: isDark ? '#fff' : '#000' }} className="font-semibold">informed citizenship</strong>
-          </p>
+          </p></Reveal>
         </header>
 
         {/* Content */}
@@ -49,7 +52,7 @@ export default function About() {
               border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
             }}
           >
-            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}>Our Mission</h2>
+            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}><AnimatedWords>Our Mission</AnimatedWords></h2>
             <p className="text-xl leading-relaxed mb-6" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
               America First is an independent civic education and advocacy organization in formation,
               committed to restoring logical reasoning, fairness, and principled
@@ -71,7 +74,7 @@ export default function About() {
               border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
             }}
           >
-            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}>What We Believe</h2>
+            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}><AnimatedWords>What We Believe</AnimatedWords></h2>
             <div className="space-y-6 text-xl leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
               <p>
                 Our mission is to educate Americans and legal residents on the principles
@@ -102,7 +105,7 @@ export default function About() {
               border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
             }}
           >
-            <h2 className="text-4xl font-bold mb-8" style={{ color: '#3b82f6' }}>Our Values</h2>
+            <h2 className="text-4xl font-bold mb-8" style={{ color: '#3b82f6' }}><AnimatedWords>Our Values</AnimatedWords></h2>
             <ul className="space-y-5">
               {[
                 { title: 'Truth & Data', desc: 'Every position must be backed by facts, evidence, and rigorous analysis' },
@@ -132,7 +135,7 @@ export default function About() {
               border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
             }}
           >
-            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}>Contact Us</h2>
+            <h2 className="text-4xl font-bold mb-6" style={{ color: '#3b82f6' }}><AnimatedWords>Contact Us</AnimatedWords></h2>
             <p className="text-xl mb-8" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
               Have a question or want to get in touch? Fill out the form below and we'll get back to you as soon as possible.
             </p>
@@ -153,7 +156,7 @@ export default function About() {
               border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
             }}
           >
-            <h2 className="text-4xl font-bold mb-4" style={{ color: '#3b82f6' }}>Connect With Us</h2>
+            <h2 className="text-4xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Connect With Us</AnimatedWords></h2>
             <p className="text-lg mb-8" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
               Follow us on social media to stay updated on our latest articles and civic education initiatives.
             </p>

@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useTheme } from '@/components/ThemeProvider';
+import { AnimatedWords, Reveal } from '@/components/TextReveal';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 
@@ -16,14 +17,16 @@ export default function TermsOfUse() {
 
       {/* Header */}
       <header className="pt-32 pb-16 px-[6vw] max-w-[1400px] mx-auto">
-        <p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Legal</p>
+        <Reveal><p className="text-xs tracking-[0.4em] uppercase font-medium mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.4)' }}>Legal</p></Reveal>
         <h1 className="text-5xl md:text-7xl font-extrabold leading-[1.0] tracking-tight mb-6" style={{ textShadow: isDark ? '0 0 80px rgba(0, 0, 0, 0.8)' : '0 0 80px rgba(255, 255, 255, 0.8)' }}>
+<AnimatedWords stagger={0.12}>
           <span style={{ color: isDark ? '#fff' : '#000' }}>Terms</span>{' '}
           <span style={{ color: '#3b82f6' }}>of Use</span>
+</AnimatedWords>
         </h1>
-        <p className="text-lg md:text-xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
+        <Reveal delay={0.4}><p className="text-lg md:text-xl max-w-[650px]" style={{ color: isDark ? 'rgba(255, 255, 255, 0.7)' : 'rgba(0, 0, 0, 0.7)' }}>
           Last Updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
-        </p>
+        </p></Reveal>
       </header>
 
       {/* Content */}
@@ -37,7 +40,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Agreement to Terms</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Agreement to Terms</AnimatedWords></h2>
           <p className="text-lg leading-relaxed mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             By accessing and using this website ("Site"), you accept and agree to be bound by the terms and provision
             of this agreement. If you do not agree to these Terms of Use, please do not use this Site.
@@ -53,7 +56,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Use of the Site</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Use of the Site</AnimatedWords></h2>
           <div className="space-y-4 text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             <p>
               America First grants you a limited, non-exclusive, non-transferable license to access and use this Site
@@ -79,7 +82,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Intellectual Property</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Intellectual Property</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             All content on this Site, including but not limited to text, graphics, logos, images, articles, and software,
             is the property of America First or its content suppliers and is protected by United States and international
@@ -97,7 +100,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>User Submissions</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>User Submissions</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             If you submit content to us (including through contact forms or email), you grant America First a non-exclusive,
             worldwide, royalty-free license to use, reproduce, modify, and distribute such content for the purposes of
@@ -115,7 +118,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Third-Party Links and Services</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Third-Party Links and Services</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             This Site may contain links to third-party websites or services (such as social media platforms). We are not
             responsible for the content, privacy policies, or practices of any third-party sites or services. Your use
@@ -132,7 +135,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Analytics</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Analytics</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             We use Vercel Analytics to collect privacy-friendly, cookie-free analytics about how you use our Site. This includes
             information such as page views, referrer sources, and general location data (country level). This information
@@ -153,7 +156,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Disclaimer of Warranties</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Disclaimer of Warranties</AnimatedWords></h2>
           <div className="space-y-4 text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             <p>
               This Site and all content, materials, information, and services are provided "AS IS" and "AS AVAILABLE"
@@ -180,7 +183,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Limitation of Liability</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Limitation of Liability</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             To the fullest extent permitted by law, America First shall not be liable for any indirect, incidental,
             special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly
@@ -203,7 +206,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Indemnification</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Indemnification</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             You agree to indemnify, defend, and hold harmless America First, its officers, directors, employees, and
             agents from and against any claims, liabilities, damages, losses, and expenses (including reasonable
@@ -221,7 +224,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Changes to Terms of Use</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Changes to Terms of Use</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             We reserve the right to modify these Terms of Use at any time. Any changes will be posted on this page with
             an updated "Last Updated" date. Your continued use of the Site after any such changes constitutes your
@@ -238,7 +241,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Governing Law</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Governing Law</AnimatedWords></h2>
           <p className="text-lg leading-relaxed" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             These Terms of Use shall be governed by and construed in accordance with the laws of the United States,
             without regard to its conflict of law provisions. Any legal action or proceeding arising under these Terms
@@ -255,7 +258,7 @@ export default function TermsOfUse() {
             border: isDark ? '1px solid rgba(255, 255, 255, 0.06)' : '1px solid rgba(0, 0, 0, 0.08)'
           }}
         >
-          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}>Contact Us</h2>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: '#3b82f6' }}><AnimatedWords>Contact Us</AnimatedWords></h2>
           <p className="text-lg leading-relaxed mb-4" style={{ color: isDark ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)' }}>
             If you have any questions about these Terms of Use, please get in touch with us.
           </p>
