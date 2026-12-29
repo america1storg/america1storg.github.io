@@ -1,6 +1,5 @@
 import { MetadataRoute } from 'next';
 import { sql } from '@vercel/postgres';
-import { CAMPAIGNS, isCampaignLive, campaignPath } from '@/lib/seasonal';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://america1stusa.vercel.app';
@@ -15,8 +14,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/search',
     '/privacy',
     '/terms',
-    // Seasonal campaign pages, only while live
-    ...CAMPAIGNS.filter((c) => isCampaignLive(c)).map(campaignPath),
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
